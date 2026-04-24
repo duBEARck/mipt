@@ -1,0 +1,3 @@
+/home/dubearck/mipt-c++-3sem/Контест 1./task 1/build/CMakeFiles/maintask1.dir
+/home/dubearck/mipt-c++-3sem/Контест 1./task 1/build/CMakeFiles/edit_cache.dir
+/home/dubearck/mipt-c++-3sem/Контест 1./task 1/build/CMakeFiles/rebuild_cache.dir

@@ -1,0 +1,46 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "/home/dubearck/mipt-c++-3sem/\u041a\u043e\u043d\u0442\u0435\u0441\u0442_3/Project/build/_deps/sfml-subbuild/CMakeFiles/sfml-populate"
+		},
+		{
+			"file" : "/home/dubearck/mipt-c++-3sem/\u041a\u043e\u043d\u0442\u0435\u0441\u0442_3/Project/build/_deps/sfml-subbuild/CMakeFiles/sfml-populate.rule"
+		},
+		{
+			"file" : "/home/dubearck/mipt-c++-3sem/\u041a\u043e\u043d\u0442\u0435\u0441\u0442_3/Project/build/_deps/sfml-subbuild/CMakeFiles/sfml-populate-complete.rule"
+		},
+		{
+			"file" : "/home/dubearck/mipt-c++-3sem/\u041a\u043e\u043d\u0442\u0435\u0441\u0442_3/Project/build/_deps/sfml-subbuild/sfml-populate-prefix/src/sfml-populate-stamp/sfml-populate-build.rule"
+		},
+		{
+			"file" : "/home/dubearck/mipt-c++-3sem/\u041a\u043e\u043d\u0442\u0435\u0441\u0442_3/Project/build/_deps/sfml-subbuild/sfml-populate-prefix/src/sfml-populate-stamp/sfml-populate-configure.rule"
+		},
+		{
+			"file" : "/home/dubearck/mipt-c++-3sem/\u041a\u043e\u043d\u0442\u0435\u0441\u0442_3/Project/build/_deps/sfml-subbuild/sfml-populate-prefix/src/sfml-populate-stamp/sfml-populate-download.rule"
+		},
+		{
+			"file" : "/home/dubearck/mipt-c++-3sem/\u041a\u043e\u043d\u0442\u0435\u0441\u0442_3/Project/build/_deps/sfml-subbuild/sfml-populate-prefix/src/sfml-populate-stamp/sfml-populate-install.rule"
+		},
+		{
+			"file" : "/home/dubearck/mipt-c++-3sem/\u041a\u043e\u043d\u0442\u0435\u0441\u0442_3/Project/build/_deps/sfml-subbuild/sfml-populate-prefix/src/sfml-populate-stamp/sfml-populate-mkdir.rule"
+		},
+		{
+			"file" : "/home/dubearck/mipt-c++-3sem/\u041a\u043e\u043d\u0442\u0435\u0441\u0442_3/Project/build/_deps/sfml-subbuild/sfml-populate-prefix/src/sfml-populate-stamp/sfml-populate-patch.rule"
+		},
+		{
+			"file" : "/home/dubearck/mipt-c++-3sem/\u041a\u043e\u043d\u0442\u0435\u0441\u0442_3/Project/build/_deps/sfml-subbuild/sfml-populate-prefix/src/sfml-populate-stamp/sfml-populate-test.rule"
+		},
+		{
+			"file" : "/home/dubearck/mipt-c++-3sem/\u041a\u043e\u043d\u0442\u0435\u0441\u0442_3/Project/build/_deps/sfml-subbuild/sfml-populate-prefix/src/sfml-populate-stamp/sfml-populate-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"sfml-populate"
+		],
+		"name" : "sfml-populate"
+	}
+}

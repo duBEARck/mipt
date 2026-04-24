@@ -1,0 +1,1 @@
+/usr/bin/cc "CMakeFiles/ascii-tetris.dir/main.c.o" "CMakeFiles/ascii-tetris.dir/tetris.c.o" -o ascii-tetris  -lncurses -ltinfo 

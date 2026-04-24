@@ -1,0 +1,3 @@
+/home/dubearck/mipt-c++-3sem/Контест 1./task 2/ASCII-Tetris/build/CMakeFiles/ascii-tetris.dir
+/home/dubearck/mipt-c++-3sem/Контест 1./task 2/ASCII-Tetris/build/CMakeFiles/edit_cache.dir
+/home/dubearck/mipt-c++-3sem/Контест 1./task 2/ASCII-Tetris/build/CMakeFiles/rebuild_cache.dir

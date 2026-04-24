@@ -1,0 +1,1 @@
+/usr/bin/g++ CMakeFiles/maintask1.dir/main.cpp.o -o maintask1 
