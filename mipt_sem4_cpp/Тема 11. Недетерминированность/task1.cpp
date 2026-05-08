@@ -38,11 +38,10 @@ int main() {
             if (to_fly && flights > 0){
                 #pragma omp critical
                 {
-                    flights -= 1;
                     printf("Eagle flew away for meat %d times\n", 3 - flights);
                     sleep(3);
                     meat = 5;
-                    to_fly = 0;
+                    flights -= 1;
                 }
             }
         }
